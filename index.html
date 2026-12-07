@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#081225">
+  <title>FXM LIFE COMMAND</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">FXM<span>✦</span></div>
+        <div><strong>LIFE COMMAND</strong><small>PERSONAL EXECUTIVE OS</small></div>
+      </div>
+      <div class="profile-mini">
+        <div class="avatar" id="avatarInitials">YM</div>
+        <div><strong id="sideName">Executive</strong><small id="sideRole">Founder · FXM Digital</small></div>
+        <span class="status-dot"></span>
+      </div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav id="mainNav">
+        <button class="nav-item active" data-view="dashboard"><span>◫</span> Overview</button>
+        <button class="nav-item" data-view="deen"><span>☾</span> Islamic Routine</button>
+        <button class="nav-item" data-view="business"><span>▦</span> FXM CEO</button>
+        <button class="nav-item" data-view="trading"><span>⌁</span> Trading Desk</button>
+        <button class="nav-item" data-view="tasks"><span>✓</span> Daily Tasks</button>
+        <button class="nav-item" data-view="journal"><span>✎</span> Personal Journal</button>
+        <button class="nav-item" data-view="analytics"><span>▥</span> Analytics</button>
+      </nav>
+      <div class="nav-label">SYSTEM</div>
+      <nav><button class="nav-item" data-view="settings"><span>⚙</span> Settings & Backup</button></nav>
+      <div class="sidebar-bottom">
+        <div class="quote-card"><span>✧ DAILY PRINCIPLE</span><p>“Small consistent actions build extraordinary lives.”</p></div>
+        <small>FXM DIGITAL SERVICES · 2026</small>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="menuToggle" aria-label="Open menu">☰</button>
+        <div class="crumb"><span>FXM /</span> <strong id="pageCrumb">Overview</strong></div>
+        <div class="top-actions"><div class="live-date"><span class="live-dot"></span><span id="topDate"></span></div><button class="icon-btn" id="quickAddBtn" title="Add task">＋</button><div class="top-avatar" id="topAvatar">YM</div></div>
+      </header>
+      <div class="content-wrap">
+        <section class="view active" id="view-dashboard">
+          <div class="welcome-row">
+            <div><div class="eyebrow">MONDAY MINDSET · EXECUTE WITH INTENTION</div><h1>Command your day<span>.</span></h1><p class="muted" id="welcomeDate">Your personal command centre.</p></div>
+            <div class="date-chip"><span>✧</span><div><small>TODAY'S FOCUS</small><strong id="focusToday">Discipline over motivation</strong></div></div>
+          </div>
+          <div class="stat-grid">
+            <article class="stat-card accent-blue"><div class="stat-head"><span>DAILY PROGRESS</span><span class="stat-icon">◉</span></div><div class="stat-value" id="dashDaily">0%</div><div class="progress-track"><i id="dashDailyBar"></i></div><small id="dashTaskCount">0 of 0 actions completed</small></article>
+            <article class="stat-card"><div class="stat-head"><span>WEEKLY CONSISTENCY</span><span class="stat-icon gold">✦</span></div><div class="stat-value" id="dashWeekly">0%</div><div class="progress-track"><i id="dashWeeklyBar"></i></div><small>Based on recorded daily activity</small></article>
+            <article class="stat-card"><div class="stat-head"><span>BUSINESS NET</span><span class="stat-icon">₦</span></div><div class="stat-value" id="dashNet">₦0</div><small id="dashBusinessSub">Income less expenses</small></article>
+            <article class="stat-card"><div class="stat-head"><span>TRADING WIN RATE</span><span class="stat-icon gold">↗</span></div><div class="stat-value" id="dashWin">0%</div><small id="dashTradeSub">0 closed trades recorded</small></article>
+          </div>
+          <div class="section-heading"><div><div class="eyebrow">TODAY AT A GLANCE</div><h2>Daily command</h2></div><button class="text-btn" data-go="tasks">View all tasks ↗</button></div>
+          <div class="dashboard-grid">
+            <article class="panel daily-panel"><div class="panel-title"><div><h3>Priority checklist</h3><p class="muted">Your actions for today</p></div><span class="pill" id="taskPill">0 COMPLETE</span></div><div id="dashTaskList" class="compact-list"></div><button class="outline-btn full-btn" data-go="tasks">Manage daily tasks</button></article>
+            <article class="panel"><div class="panel-title"><div><h3>Life balance</h3><p class="muted">Progress across your pillars</p></div></div><div id="pillarBars" class="pillar-list"></div></article>
+          </div>
+          <div class="dashboard-grid lower-grid">
+            <article class="panel"><div class="panel-title"><div><h3>Business pipeline</h3><p class="muted">Client and project snapshot</p></div><button class="text-btn" data-go="business">Open CEO desk ↗</button></div><div class="mini-metrics"><div><small>PROSPECTS TODAY</small><strong id="dashProspects">0 / 5</strong></div><div><small>ACTIVE PROJECTS</small><strong id="dashProjects">0</strong></div><div><small>FOLLOW-UPS DUE</small><strong id="dashFollowups">0</strong></div></div></article>
+            <article class="panel"><div class="panel-title"><div><h3>Trading development</h3><p class="muted">Build skill before size</p></div><button class="text-btn" data-go="trading">Trading desk ↗</button></div><div class="trade-snapshot"><div class="ring" id="learningRing"><span id="learningPercent">0%</span></div><div><strong id="learningLabel">SMC learning plan</strong><p class="muted" id="learningSub">0 learning sessions logged</p><div class="tiny-tags"><span>LEARN</span><span>BACKTEST</span><span>REVIEW</span></div></div></div></article>
+          </div>
+        </section>
+
+        <section class="view" id="view-deen">
+          <div class="page-heading"><div><div class="eyebrow">SPIRITUAL FOUNDATION</div><h1>Islamic routine<span>.</span></h1><p class="muted">Protect your connection with Allah through consistency.</p></div><div class="date-chip"><span>☾</span><div><small>DAILY CONSISTENCY</small><strong id="deenPercent">0% completed</strong></div></div></div>
+          <div class="stat-grid three"><article class="stat-card"><div class="stat-head"><span>PRAYERS COMPLETED</span><span class="stat-icon gold">☾</span></div><div class="stat-value" id="prayerCount">0 / 5</div><small id="deenWeekly">Weekly consistency: 0%</small></article><article class="stat-card"><div class="stat-head"><span>QUR'AN & ADHKAR</span><span class="stat-icon">✧</span></div><div class="stat-value" id="deenExtras">0 / 4</div><small>Daily remembrance habits</small></article><article class="stat-card"><div class="stat-head"><span>TAHAJJUD</span><span class="stat-icon gold">☼</span></div><div class="stat-value" id="tahajjudStatus">Pending</div><small>Voluntary night prayer</small></article></div>
+          <div class="dashboard-grid">
+            <article class="panel"><div class="panel-title"><div><h3>Prayer schedule</h3><p class="muted">Edit times to match your local timetable</p></div><button class="text-btn" id="editPrayerBtn">Edit times ✎</button></div><div id="prayerList" class="prayer-list"></div><div class="note">Prayer times are manually managed. Confirm the daily timetable with a trusted local mosque.</div></article>
+            <article class="panel"><div class="panel-title"><div><h3>Daily worship checklist</h3><p class="muted">Mark each action when completed</p></div><span class="pill gold-pill" id="deenPill">0 / 10</span></div><div id="deenChecklist" class="check-list"></div></article>
+          </div>
+          <article class="panel section-gap"><div class="panel-title"><div><h3>Du'a tracker</h3><p class="muted">Record personal supplications and gratitude</p></div><button class="primary-btn" id="addDuaBtn">＋ Add du'a</button></div><div id="duaList" class="dua-list"></div></article>
+        </section>
+
+        <section class="view" id="view-business">
+          <div class="page-heading"><div><div class="eyebrow">FXM DIGITAL SERVICES</div><h1>CEO command desk<span>.</span></h1><p class="muted">Build relationships, deliver value and manage the numbers.</p></div><button class="primary-btn" id="addClientBtn">＋ Add client</button></div>
+          <div class="stat-grid"><article class="stat-card"><div class="stat-head"><span>TOTAL REVENUE</span><span class="stat-icon gold">₦</span></div><div class="stat-value" id="bizRevenue">₦0</div><small>All recorded income</small></article><article class="stat-card"><div class="stat-head"><span>TOTAL EXPENSES</span><span class="stat-icon">↘</span></div><div class="stat-value" id="bizExpenses">₦0</div><small>All recorded expenses</small></article><article class="stat-card accent-blue"><div class="stat-head"><span>NET PROFIT</span><span class="stat-icon gold">✦</span></div><div class="stat-value" id="bizProfit">₦0</div><small>Revenue minus expenses</small></article><article class="stat-card"><div class="stat-head"><span>MONTHLY GOAL</span><span class="stat-icon">◎</span></div><div class="stat-value" id="bizGoalValue">₦0</div><div class="progress-track"><i id="bizGoalBar"></i></div><small id="bizGoalSub">Set your monthly target in settings</small></article></div>
+          <div class="dashboard-grid">
+            <article class="panel"><div class="panel-title"><div><h3>Five-prospect discipline</h3><p class="muted">Track today's outreach activity</p></div><span class="pill" id="prospectCount">0 / 5</span></div><div id="prospectList" class="prospect-list"></div><div class="inline-form"><input id="prospectInput" placeholder="Prospect / business name"><button class="primary-btn" id="addProspectBtn">Add</button></div></article>
+            <article class="panel"><div class="panel-title"><div><h3>Financial activity</h3><p class="muted">Record business income or expense</p></div></div><form id="financeForm" class="form-grid"><label>Type<select id="financeType"><option value="income">Income</option><option value="expense">Expense</option></select></label><label>Amount (₦)<input id="financeAmount" type="number" min="0.01" step="0.01" required placeholder="e.g. 50000"></label><label class="span-2">Description<input id="financeDesc" required placeholder="Website project payment"></label><label>Date<input id="financeDate" type="date" required></label><button class="primary-btn align-end">Save transaction</button></form></article>
+          </div>
+          <article class="panel section-gap"><div class="panel-title"><div><h3>Client relationship manager</h3><p class="muted">Your contacts, status and next follow-up</p></div><input id="clientSearch" class="search-input" placeholder="Search clients..."></div><div class="table-wrap"><table><thead><tr><th>CLIENT</th><th>CONTACT</th><th>STATUS</th><th>FOLLOW-UP</th><th>ACTIONS</th></tr></thead><tbody id="clientTable"></tbody></table></div></article>
+          <div class="dashboard-grid section-gap">
+            <article class="panel"><div class="panel-title"><div><h3>Project portfolio</h3><p class="muted">Track delivery from start to finish</p></div><button class="text-btn" id="addProjectBtn">＋ Add project</button></div><div id="projectList" class="project-list"></div></article>
+            <article class="panel"><div class="panel-title"><div><h3>Recent transactions</h3><p class="muted">Income and expenditure ledger</p></div></div><div id="transactionList" class="transaction-list"></div></article>
+          </div>
+        </section>
+
+        <section class="view" id="view-trading">
+          <div class="page-heading"><div><div class="eyebrow">PROCESS · PATIENCE · PRECISION</div><h1>Trading desk<span>.</span></h1><p class="muted">Measure execution quality, not just outcomes.</p></div><button class="primary-btn" id="addTradeBtn">＋ Log trade</button></div>
+          <div class="stat-grid"><article class="stat-card"><div class="stat-head"><span>WIN RATE</span><span class="stat-icon gold">↗</span></div><div class="stat-value" id="tradeWinRate">0%</div><small id="tradeWinCount">0 wins / 0 closed</small></article><article class="stat-card"><div class="stat-head"><span>NET R</span><span class="stat-icon">⌁</span></div><div class="stat-value" id="tradeNetR">0.00R</div><small>Sum of recorded R multiples</small></article><article class="stat-card"><div class="stat-head"><span>AVG R:R</span><span class="stat-icon gold">◎</span></div><div class="stat-value" id="tradeAvgRR">0.00</div><small>Average planned risk-to-reward</small></article><article class="stat-card"><div class="stat-head"><span>BACKTEST SESSIONS</span><span class="stat-icon">▤</span></div><div class="stat-value" id="backtestCount">0</div><small>Documented practice sessions</small></article></div>
+          <div class="dashboard-grid">
+            <article class="panel"><div class="panel-title"><div><h3>SMC learning tracker</h3><p class="muted">Track study topics and practical mastery</p></div><button class="text-btn" id="addLearningBtn">＋ Add topic</button></div><div id="learningList" class="learning-list"></div></article>
+            <article class="panel"><div class="panel-title"><div><h3>Backtesting log</h3><p class="muted">Record evidence-based practice</p></div><button class="text-btn" id="addBacktestBtn">＋ Log session</button></div><div id="backtestList" class="backtest-list"></div></article>
+          </div>
+          <article class="panel section-gap"><div class="panel-title"><div><h3>Trading journal</h3><p class="muted">Entries, risk and outcome analysis</p></div><span class="pill">PERSONAL PERFORMANCE RECORD</span></div><div class="table-wrap"><table><thead><tr><th>DATE / PAIR</th><th>SETUP</th><th>ENTRY · SL · TP</th><th>RISK</th><th>R:R</th><th>RESULT</th><th>ACTIONS</th></tr></thead><tbody id="tradeTable"></tbody></table></div></article>
+          <div class="dashboard-grid section-gap">
+            <article class="panel"><div class="panel-title"><div><h3>Prop firm accounts</h3><p class="muted">Monitor challenge rules and progress</p></div><button class="text-btn" id="addPropBtn">＋ Add account</button></div><div id="propList" class="prop-list"></div></article>
+            <article class="panel"><div class="panel-title"><div><h3>Payout records</h3><p class="muted">Track verified payouts</p></div><button class="text-btn" id="addPayoutBtn">＋ Record payout</button></div><div id="payoutList" class="transaction-list"></div></article>
+          </div>
+        </section>
+
+        <section class="view" id="view-tasks">
+          <div class="page-heading"><div><div class="eyebrow">INTENTION INTO ACTION</div><h1>Daily tasks<span>.</span></h1><p class="muted">Create a repeatable structure and protect your priorities.</p></div><button class="primary-btn" id="addTaskBtn">＋ New task</button></div>
+          <div class="task-summary panel"><div><small>TODAY'S COMPLETION</small><strong id="taskPagePercent">0%</strong></div><div class="progress-track"><i id="taskPageBar"></i></div><div><small>COMPLETED</small><strong id="taskPageCount">0 / 0</strong></div><button class="outline-btn" id="resetTasksBtn">↻ Reset today</button></div>
+          <div class="task-filter"><button class="filter-btn active" data-filter="all">All tasks</button><button class="filter-btn" data-filter="open">To do</button><button class="filter-btn" data-filter="done">Completed</button></div>
+          <div id="taskBoard" class="task-board"></div>
+          <article class="panel section-gap"><div class="panel-title"><div><h3>Recent daily history</h3><p class="muted">Your saved completion records</p></div></div><div id="taskHistory" class="history-grid"></div></article>
+        </section>
+
+        <section class="view" id="view-journal">
+          <div class="page-heading"><div><div class="eyebrow">REFLECT · LEARN · IMPROVE</div><h1>Personal journal<span>.</span></h1><p class="muted">A private space to review the person you are becoming.</p></div><button class="primary-btn" id="newJournalBtn">＋ New entry</button></div>
+          <div class="journal-layout"><article class="panel journal-editor"><div class="panel-title"><div><h3 id="journalFormTitle">Daily reflection</h3><p class="muted">Your entries stay in this browser.</p></div><span class="pill" id="journalDateLabel">TODAY</span></div><form id="journalForm"><input type="hidden" id="journalId"><label>Date<input type="date" id="journalDate" required></label><label>Today's achievements<textarea id="journalAchievements" rows="3" placeholder="What did you accomplish today?"></textarea></label><label>Mistakes / challenges<textarea id="journalMistakes" rows="3" placeholder="What could have gone better?"></textarea></label><label>Lessons learned<textarea id="journalLessons" rows="3" placeholder="What did today teach you?"></textarea></label><label>Gratitude<textarea id="journalGratitude" rows="2" placeholder="What are you grateful for?"></textarea></label><label>Tomorrow's priorities<textarea id="journalPriorities" rows="2" placeholder="What matters most tomorrow?"></textarea></label><button class="primary-btn full-btn">Save journal entry</button></form></article><article class="panel"><div class="panel-title"><div><h3>Previous entries</h3><p class="muted">Revisit your progress</p></div><input id="journalSearch" class="search-input" placeholder="Search entries..."></div><div id="journalEntries" class="journal-entries"></div></article></div>
+        </section>
+
+        <section class="view" id="view-analytics">
+          <div class="page-heading"><div><div class="eyebrow">MEASURE WHAT MATTERS</div><h1>Performance analytics<span>.</span></h1><p class="muted">A clear view of your consistency, business and trading.</p></div><select id="analyticsPeriod" class="period-select"><option value="week">Last 7 days</option><option value="month">Last 30 days</option><option value="all">All time</option></select></div>
+          <div class="dashboard-grid"><article class="panel chart-panel"><div class="panel-title"><div><h3>Productivity trend</h3><p class="muted">Daily task completion</p></div></div><canvas id="productivityChart" height="230"></canvas></article><article class="panel chart-panel"><div class="panel-title"><div><h3>Business cash flow</h3><p class="muted">Income compared with expenses</p></div></div><canvas id="financeChart" height="230"></canvas></article></div>
+          <div class="dashboard-grid section-gap"><article class="panel chart-panel"><div class="panel-title"><div><h3>Trading outcomes</h3><p class="muted">Wins, losses and breakeven trades</p></div></div><canvas id="tradingChart" height="230"></canvas></article><article class="panel"><div class="panel-title"><div><h3>Life pillar consistency</h3><p class="muted">Current daily completion by area</p></div></div><div id="analyticsPillars" class="pillar-list"></div></article></div>
+          <div class="stat-grid three section-gap"><article class="stat-card"><div class="stat-head"><span>ISLAMIC ROUTINE</span><span class="stat-icon gold">☾</span></div><div class="stat-value" id="analyticsDeen">0%</div><small>Today's worship checklist</small></article><article class="stat-card"><div class="stat-head"><span>BUSINESS TRANSACTIONS</span><span class="stat-icon">₦</span></div><div class="stat-value" id="analyticsTransactions">0</div><small>Income and expense records</small></article><article class="stat-card"><div class="stat-head"><span>TRADES JOURNALED</span><span class="stat-icon gold">⌁</span></div><div class="stat-value" id="analyticsTrades">0</div><small>All trading journal entries</small></article></div>
+        </section>
+
+        <section class="view" id="view-settings">
+          <div class="page-heading"><div><div class="eyebrow">PERSONALISE YOUR COMMAND CENTRE</div><h1>Settings & backup<span>.</span></h1><p class="muted">Manage your profile, preferences and personal data.</p></div></div>
+          <div class="settings-grid"><article class="panel"><div class="panel-title"><div><h3>Profile settings</h3><p class="muted">Personalise your workspace identity</p></div></div><form id="profileForm" class="settings-form"><label>Full name<input id="profileName" required></label><label>Role / description<input id="profileRole"></label><label>Business name<input id="profileBusiness"></label><label>Monthly business revenue goal (₦)<input id="profileGoal" type="number" min="0" step="1000"></label><button class="primary-btn">Save profile</button></form></article><article class="panel"><div class="panel-title"><div><h3>Appearance</h3><p class="muted">Choose your command centre theme</p></div></div><div class="theme-options"><button type="button" class="theme-option active" data-theme="midnight"><span class="theme-swatch midnight-swatch"></span><strong>01 · Midnight Royale</strong><small>Obsidian navy · Champagne gold · Royal blue</small><em>Signature executive</em></button><button type="button" class="theme-option" data-theme="sapphire"><span class="theme-swatch sapphire-swatch"></span><strong>02 · Sapphire Atelier</strong><small>Deep sapphire · Platinum · Ice blue</small><em>Modern boardroom</em></button><button type="button" class="theme-option" data-theme="emerald"><span class="theme-swatch emerald-swatch"></span><strong>03 · Emerald Noir</strong><small>Forest emerald · Antique gold · Ivory</small><em>Quiet luxury</em></button></div></article><article class="panel"><div class="panel-title"><div><h3>Data management</h3><p class="muted">Your data is stored locally in this browser.</p></div></div><div class="backup-actions"><button class="outline-btn" id="exportBtn">⇩ Export full backup (.json)</button><label class="outline-btn file-label">⇧ Import backup<input type="file" id="importFile" accept=".json,application/json" hidden></label><button class="danger-btn" id="clearDataBtn">Delete all local data</button></div><div class="note">Export backups regularly. Clearing browser data or using another browser/device can remove access to locally stored records. Imported backups replace the current workspace data.</div></article><article class="panel"><div class="panel-title"><div><h3>Workspace information</h3><p class="muted">FXM LIFE COMMAND</p></div></div><div class="info-rows"><div><span>Version</span><strong>1.0.0</strong></div><div><span>Storage</span><strong>Browser LocalStorage</strong></div><div><span>Deployment</span><strong>GitHub Pages ready</strong></div><div><span>Connectivity</span><strong>Offline after first load*</strong></div></div><p class="muted tiny-note">*Google Fonts require an internet connection; system fonts are used as fallback.</p></article></div>
+        </section>
+      </div>
+      <footer class="footer"><span>FXM LIFE COMMAND</span><span>DISCIPLINE IS THE DIFFERENCE <b>✦</b></span></footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop"><div class="modal" role="dialog" aria-modal="true"><div class="modal-head"><div><div class="eyebrow">FXM LIFE COMMAND</div><h3 id="modalTitle">Add record</h3></div><button class="icon-btn" id="modalClose">×</button></div><div id="modalBody"></div></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
